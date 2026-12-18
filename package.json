@@ -1,0 +1,13 @@
+{
+  "name": "asimko-travel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASIMKO Travel & Tourism Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
